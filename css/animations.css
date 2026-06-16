@@ -1,0 +1,48 @@
+/* Scroll Animations */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Specific delays if needed */
+.reveal.delay-1 { transition-delay: 0.1s; }
+.reveal.delay-2 { transition-delay: 0.2s; }
+.reveal.delay-3 { transition-delay: 0.3s; }
+
+/* Hero Entrance */
+@keyframes slideUpFade {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-animate {
+    animation: slideUpFade 1s forwards ease-out;
+}
+
+/* Hover effects for cards */
+.continent-card, .card {
+    transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+}
+
+.continent-card:hover, .card:hover {
+    transform: scale(1.04);
+    box-shadow: 0 10px 30px rgba(201, 168, 76, 0.3); /* Default golden shadow */
+}
+
+/* Continental shadow colors */
+.afrique-card:hover, .afrique-page .card:hover { box-shadow: 0 10px 30px rgba(193, 68, 14, 0.4); }
+.asie-card:hover, .asie-page .card:hover { box-shadow: 0 10px 30px rgba(181, 0, 42, 0.4); }
+.europe-card:hover, .europe-page .card:hover { box-shadow: 0 10px 30px rgba(26, 58, 107, 0.4); }
+.amerique-card:hover, .amerique-page .card:hover { box-shadow: 0 10px 30px rgba(45, 106, 45, 0.4); }

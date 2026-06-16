@@ -1,0 +1,10 @@
+:root {
+    --continent-primary: #C1440E;
+    --continent-bg: #1a0c07;
+    --continent-text: #f5ddc8;
+}
+body.afrique-page {
+    background-color: var(--continent-bg);
+    color: var(--continent-text);
+}
+.afrique-page .section-title { color: var(--continent-primary); }

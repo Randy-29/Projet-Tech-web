@@ -5,13 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Afrique | Saveurs du Monde</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/afrique.css">
 </head>
-<body>
+<body class="afrique-page">
+    <div id="loader"></div>
+    <div id="custom-cursor"></div>
+
     <nav class="scrolled">
         <div class="brand">Saveurs du Monde</div>
+        <div class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
         <ul class="nav-links">
             <li><a href="index.html">Accueil</a></li>
-            <li><a href="afrique.html">Afrique</a></li>
+            <li><a href="afrique.html" class="active">Afrique</a></li>
             <li><a href="asie.html">Asie</a></li>
             <li><a href="europe.html">Europe</a></li>
             <li><a href="amerique.html">Amérique</a></li>
@@ -19,33 +29,44 @@
         </ul>
     </nav>
 
-    <section style="margin-top: 80px;">
-        <h2 class="section-title fade-in">Gastronomie Africaine</h2>
-        <div class="specialties-grid">
-            <div class="card specialty-card fade-in">
-                <img src="images/afrique1.svg" alt="Couscous" class="specialty-img">
-                <div class="specialty-content">
-                    <h3>Le Couscous</h3>
-                    <p>Un plat emblématique du Maghreb, composé de semoule de blé vapeur accompagnée de légumes fondants et de viandes parfumées.</p>
+    <header class="hero hero-animate" style="height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/afrique/hero.svg'); background-size: cover;">
+        <h1 style="font-size: 5rem; margin-bottom: 10px;">L'Afrique</h1>
+        <p style="font-size: 1.5rem; letter-spacing: 2px; text-transform: uppercase;">Épices et Traditions Ancestrales</p>
+    </header>
+
+    <section>
+        <h2 class="section-title reveal">Spécialités Continentales</h2>
+        <div class="specialties-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+            <div class="card reveal" style="background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                <img src="images/afrique/couscous.svg" alt="Couscous" style="width: 100%; height: 250px; object-fit: cover;">
+                <div style="padding: 30px;">
+                    <h3 style="color: var(--continent-primary); margin-bottom: 15px;">Le Couscous Royal</h3>
+                    <p>Semoule fine, légumes du soleil et viandes fondantes, le joyau du Maghreb.</p>
                 </div>
             </div>
-            <div class="card specialty-card fade-in">
-                <img src="images/afrique2.svg" alt="Mafé" class="specialty-img">
-                <div class="specialty-content">
-                    <h3>Le Mafé</h3>
-                    <p>Un ragoût onctueux à base de pâte d'arachide, typique de l'Afrique de l'Ouest, souvent servi avec du riz blanc.</p>
+            <div class="card reveal delay-1" style="background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                <img src="images/afrique/mafe.svg" alt="Mafé" style="width: 100%; height: 250px; object-fit: cover;">
+                <div style="padding: 30px;">
+                    <h3 style="color: var(--continent-primary); margin-bottom: 15px;">Le Mafé Sénégalais</h3>
+                    <p>Un ragoût onctueux à la pâte d'arachide, pilier de l'Afrique de l'Ouest.</p>
                 </div>
             </div>
-            <div class="card specialty-card fade-in">
-                <img src="images/afrique3.svg" alt="Yassa" class="specialty-img">
-                <div class="specialty-content">
-                    <h3>Le Poulet Yassa</h3>
-                    <p>Un plat sénégalais savoureux à base de poulet mariné au citron et à de nombreux oignons caramélisés.</p>
+            <div class="card reveal delay-2" style="background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                <img src="images/afrique/yassa.svg" alt="Yassa" style="width: 100%; height: 250px; object-fit: cover;">
+                <div style="padding: 30px;">
+                    <h3 style="color: var(--continent-primary); margin-bottom: 15px;">Poulet Yassa</h3>
+                    <p>Une marinade citronnée et oignonnée pour une explosion de fraîcheur et de caractère.</p>
                 </div>
             </div>
         </div>
     </section>
 
+    <footer>
+        <div class="footer-logo">Saveurs du Monde</div>
+        <p>&copy; 2024 - Voyage Culinaire Haut de Gamme</p>
+    </footer>
+
     <script src="js/main.js"></script>
+    <script src="js/scroll.js"></script>
 </body>
 </html>

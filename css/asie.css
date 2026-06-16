@@ -1,0 +1,10 @@
+:root {
+    --continent-primary: #B5002A;
+    --continent-bg: #150008;
+    --continent-text: #f7d6d6;
+}
+body.asie-page {
+    background-color: var(--continent-bg);
+    color: var(--continent-text);
+}
+.asie-page .section-title { color: var(--continent-primary); }

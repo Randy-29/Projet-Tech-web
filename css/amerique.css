@@ -1,0 +1,10 @@
+:root {
+    --continent-primary: #2d6a2d;
+    --continent-bg: #081208;
+    --continent-text: #d4edda;
+}
+body.amerique-page {
+    background-color: var(--continent-bg);
+    color: var(--continent-text);
+}
+.amerique-page .section-title { color: var(--continent-primary); }

@@ -5,47 +5,68 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Amérique | Saveurs du Monde</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/amerique.css">
 </head>
-<body>
+<body class="amerique-page">
+    <div id="loader"></div>
+    <div id="custom-cursor"></div>
+
     <nav class="scrolled">
         <div class="brand">Saveurs du Monde</div>
+        <div class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
         <ul class="nav-links">
             <li><a href="index.html">Accueil</a></li>
             <li><a href="afrique.html">Afrique</a></li>
             <li><a href="asie.html">Asie</a></li>
             <li><a href="europe.html">Europe</a></li>
-            <li><a href="amerique.html">Amérique</a></li>
+            <li><a href="amerique.html" class="active">Amérique</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
     </nav>
 
-    <section style="margin-top: 80px;">
-        <h2 class="section-title fade-in">Gastronomie Américaine</h2>
-        <div class="specialties-grid">
-            <div class="card specialty-card fade-in">
-                <img src="images/amerique1.svg" alt="Tacos" class="specialty-img">
-                <div class="specialty-content">
-                    <h3>Tacos al Pastor</h3>
-                    <p>La quintessence du Mexique : de fines tranches de porc mariné servies sur de petites tortillas de maïs.</p>
+    <header class="hero hero-animate" style="height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/amerique/hero.svg'); background-size: cover;">
+        <h1 style="font-size: 5rem; margin-bottom: 10px;">L'Amérique</h1>
+        <p style="font-size: 1.5rem; letter-spacing: 2px; text-transform: uppercase;">Fusion et Audace Culinaire</p>
+    </header>
+
+    <section>
+        <h2 class="section-title reveal">Spécialités Continentales</h2>
+        <div class="specialties-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+            <div class="card reveal" style="background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                <img src="images/amerique/tacos.svg" alt="Tacos" style="width: 100%; height: 250px; object-fit: cover;">
+                <div style="padding: 30px;">
+                    <h3 style="color: var(--continent-primary); margin-bottom: 15px;">Tacos al Pastor</h3>
+                    <p>La quintessence de la street food mexicaine raffinée.</p>
                 </div>
             </div>
-            <div class="card specialty-card fade-in">
-                <img src="images/amerique2.svg" alt="Burger" class="specialty-img">
-                <div class="specialty-content">
-                    <h3>Burger Gourmet</h3>
-                    <p>L'icône des États-Unis revisitée avec des ingrédients nobles : bœuf de qualité, fromages affinés et pain artisanal.</p>
+            <div class="card reveal delay-1" style="background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                <img src="images/amerique/burger.svg" alt="Burger" style="width: 100%; height: 250px; object-fit: cover;">
+                <div style="padding: 30px;">
+                    <h3 style="color: var(--continent-primary); margin-bottom: 15px;">Burger Artisanal</h3>
+                    <p>L'icône américaine réinventée avec des produits d'exception.</p>
                 </div>
             </div>
-            <div class="card specialty-card fade-in">
-                <img src="images/amerique3.svg" alt="Ceviche" class="specialty-img">
-                <div class="specialty-content">
-                    <h3>Ceviche Péruvien</h3>
-                    <p>La fraîcheur du Pacifique : poisson cru "cuit" dans du jus de citron vert avec piment et coriandre.</p>
+            <div class="card reveal delay-2" style="background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                <img src="images/amerique/ceviche.svg" alt="Ceviche" style="width: 100%; height: 250px; object-fit: cover;">
+                <div style="padding: 30px;">
+                    <h3 style="color: var(--continent-primary); margin-bottom: 15px;">Ceviche Péruvien</h3>
+                    <p>La fraîcheur brute de l'océan sublimée par le piment et le citron.</p>
                 </div>
             </div>
         </div>
     </section>
 
+    <footer>
+        <div class="footer-logo">Saveurs du Monde</div>
+        <p>&copy; 2024 - Voyage Culinaire Haut de Gamme</p>
+    </footer>
+
     <script src="js/main.js"></script>
+    <script src="js/scroll.js"></script>
 </body>
 </html>

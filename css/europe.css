@@ -1,0 +1,10 @@
+:root {
+    --continent-primary: #1a3a6b;
+    --continent-bg: #080e1a;
+    --continent-text: #d0dff5;
+}
+body.europe-page {
+    background-color: var(--continent-bg);
+    color: var(--continent-text);
+}
+.europe-page .section-title { color: var(--continent-primary); }

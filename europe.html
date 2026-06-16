@@ -5,47 +5,68 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Europe | Saveurs du Monde</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/europe.css">
 </head>
-<body>
+<body class="europe-page">
+    <div id="loader"></div>
+    <div id="custom-cursor"></div>
+
     <nav class="scrolled">
         <div class="brand">Saveurs du Monde</div>
+        <div class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
         <ul class="nav-links">
             <li><a href="index.html">Accueil</a></li>
             <li><a href="afrique.html">Afrique</a></li>
             <li><a href="asie.html">Asie</a></li>
-            <li><a href="europe.html">Europe</a></li>
+            <li><a href="europe.html" class="active">Europe</a></li>
             <li><a href="amerique.html">Amérique</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
     </nav>
 
-    <section style="margin-top: 80px;">
-        <h2 class="section-title fade-in">Gastronomie Européenne</h2>
-        <div class="specialties-grid">
-            <div class="card specialty-card fade-in">
-                <img src="images/europe1.svg" alt="Boeuf Bourguignon" class="specialty-img">
-                <div class="specialty-content">
-                    <h3>Bœuf Bourguignon</h3>
-                    <p>Un pilier de la cuisine française : de la viande de bœuf mijotée longuement dans une sauce au vin rouge et aromates.</p>
+    <header class="hero hero-animate" style="height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/europe/hero.svg'); background-size: cover;">
+        <h1 style="font-size: 5rem; margin-bottom: 10px;">L'Europe</h1>
+        <p style="font-size: 1.5rem; letter-spacing: 2px; text-transform: uppercase;">Haute Gastronomie et Terroir</p>
+    </header>
+
+    <section>
+        <h2 class="section-title reveal">Spécialités Continentales</h2>
+        <div class="specialties-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
+            <div class="card reveal" style="background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                <img src="images/europe/bourguignon.svg" alt="Boeuf Bourguignon" style="width: 100%; height: 250px; object-fit: cover;">
+                <div style="padding: 30px;">
+                    <h3 style="color: var(--continent-primary); margin-bottom: 15px;">Bœuf Bourguignon</h3>
+                    <p>La quintessence du terroir français, mijoté dans le vin rouge.</p>
                 </div>
             </div>
-            <div class="card specialty-card fade-in">
-                <img src="images/europe2.svg" alt="Paella" class="specialty-img">
-                <div class="specialty-content">
-                    <h3>La Paella</h3>
-                    <p>Le soleil de l'Espagne dans une poêle : riz safrané, fruits de mer et viandes, un festival de couleurs.</p>
+            <div class="card reveal delay-1" style="background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                <img src="images/europe/paella.svg" alt="Paella" style="width: 100%; height: 250px; object-fit: cover;">
+                <div style="padding: 30px;">
+                    <h3 style="color: var(--continent-primary); margin-bottom: 15px;">Paella Valenciana</h3>
+                    <p>Un festin de riz safrané et de produits de la mer d'Espagne.</p>
                 </div>
             </div>
-            <div class="card specialty-card fade-in">
-                <img src="images/europe3.svg" alt="Pizza" class="specialty-img">
-                <div class="specialty-content">
-                    <h3>La Pizza Napoletana</h3>
-                    <p>L'excellence italienne : une pâte fine et aérée, des tomates San Marzano et de la mozzarella di bufala.</p>
+            <div class="card reveal delay-2" style="background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
+                <img src="images/europe/pizza.svg" alt="Pizza" style="width: 100%; height: 250px; object-fit: cover;">
+                <div style="padding: 30px;">
+                    <h3 style="color: var(--continent-primary); margin-bottom: 15px;">Napoli Classica</h3>
+                    <p>La simplicité sublime de la pizza traditionnelle italienne.</p>
                 </div>
             </div>
         </div>
     </section>
 
+    <footer>
+        <div class="footer-logo">Saveurs du Monde</div>
+        <p>&copy; 2024 - Voyage Culinaire Haut de Gamme</p>
+    </footer>
+
     <script src="js/main.js"></script>
+    <script src="js/scroll.js"></script>
 </body>
 </html>

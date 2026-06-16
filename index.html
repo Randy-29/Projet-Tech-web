@@ -5,12 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Saveurs du Monde | Accueil</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
 </head>
 <body>
+    <div id="loader"></div>
+    <div id="custom-cursor"></div>
+
     <nav>
         <div class="brand">Saveurs du Monde</div>
+        <div class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
         <ul class="nav-links">
-            <li><a href="index.html">Accueil</a></li>
+            <li><a href="index.html" class="active">Accueil</a></li>
             <li><a href="afrique.html">Afrique</a></li>
             <li><a href="asie.html">Asie</a></li>
             <li><a href="europe.html">Europe</a></li>
@@ -19,47 +28,50 @@
         </ul>
     </nav>
 
-    <header class="hero">
-        <div class="hero-content">
-            <h1>Saveurs du Monde</h1>
-            <p>Un voyage culinaire à travers les continents</p>
-            <a href="#continents" class="btn-gold">Explorer les continents</a>
+    <header class="hero" style="display: flex; height: 90vh; align-items: center; padding: 0 10%;">
+        <div class="hero-left hero-animate" style="flex: 1;">
+            <h1 style="font-size: 72px; color: var(--accent-gold); margin-bottom: 20px;">Saveurs du Monde</h1>
+            <p style="font-size: 1.5rem; font-style: italic; margin-bottom: 15px;">Un voyage culinaire à travers les continents</p>
+            <p style="margin-bottom: 30px; max-width: 500px;">Découvrez les recettes authentiques, les ingrédients secrets et les traditions culinaires de l'Afrique, l'Asie, l'Europe et l'Amérique.</p>
+            <a href="#selection" class="btn-gold" style="padding: 15px 30px; background: var(--accent-gold); color: #000; font-weight: bold; display: inline-block;">Explorer les saveurs →</a>
         </div>
-        <div class="hero-image-container">
-            <img src="images/hero.svg" alt="Plat gastronomique" class="hero-img">
+        <div class="hero-right hero-animate" style="flex: 1; display: flex; justify-content: flex-end;">
+            <img src="images/hero.svg" alt="Gastronomie" style="max-width: 90%; border-radius: 10px; box-shadow: 0 20px 50px rgba(0,0,0,0.5);">
         </div>
     </header>
 
-    <section id="continents">
-        <h2 class="section-title fade-in">Nos Destinations Culinaires</h2>
-        <div class="continents-grid">
-            <!-- Afrique -->
-            <a href="afrique.html" class="card fade-in">
-                <span class="card-icon">🌍</span>
-                <h3>Afrique</h3>
-                <p>Une explosion de saveurs épicées et de traditions ancestrales, du Maghreb à l'Afrique subsaharienne.</p>
+    <section id="selection">
+        <h2 class="section-title reveal">Nos Destinations</h2>
+        <div class="continents-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px;">
+            <a href="afrique.html" class="continent-card afrique-card reveal delay-1" style="background: #151515; padding: 40px; text-align: center; border-radius: 8px;">
+                <span style="font-size: 3rem; display: block; margin-bottom: 20px;">🌍</span>
+                <h3 style="color: #C1440E;">Afrique</h3>
+                <p>Épices et traditions</p>
             </a>
-            <!-- Asie -->
-            <a href="asie.html" class="card fade-in">
-                <span class="card-icon">🌏</span>
-                <h3>Asie</h3>
-                <p>L'équilibre parfait entre le sucré, le salé et l'acidité, une finesse inégalée dans chaque bouchée.</p>
+            <a href="asie.html" class="continent-card asie-card reveal delay-2" style="background: #151515; padding: 40px; text-align: center; border-radius: 8px;">
+                <span style="font-size: 3rem; display: block; margin-bottom: 20px;">🌏</span>
+                <h3 style="color: #B5002A;">Asie</h3>
+                <p>Équilibre et finesse</p>
             </a>
-            <!-- Europe -->
-            <a href="europe.html" class="card fade-in">
-                <span class="card-icon">🌍</span>
-                <h3>Europe</h3>
-                <p>Le berceau de la haute gastronomie, alliant terroir, technique et élégance intemporelle.</p>
+            <a href="europe.html" class="continent-card europe-card reveal delay-3" style="background: #151515; padding: 40px; text-align: center; border-radius: 8px;">
+                <span style="font-size: 3rem; display: block; margin-bottom: 20px;">🌍</span>
+                <h3 style="color: #1a3a6b;">Europe</h3>
+                <p>Haute gastronomie</p>
             </a>
-            <!-- Amérique -->
-            <a href="amerique.html" class="card fade-in">
-                <span class="card-icon">🌎</span>
-                <h3>Amérique</h3>
-                <p>Une fusion audacieuse de cultures, des grillades du Nord aux saveurs exotiques du Sud.</p>
+            <a href="amerique.html" class="continent-card amerique-card reveal delay-1" style="background: #151515; padding: 40px; text-align: center; border-radius: 8px;">
+                <span style="font-size: 3rem; display: block; margin-bottom: 20px;">🌎</span>
+                <h3 style="color: #2d6a2d;">Amérique</h3>
+                <p>Fusion et audace</p>
             </a>
         </div>
     </section>
 
+    <footer>
+        <div class="footer-logo">Saveurs du Monde</div>
+        <p>&copy; 2024 - Voyage Culinaire Haut de Gamme</p>
+    </footer>
+
     <script src="js/main.js"></script>
+    <script src="js/scroll.js"></script>
 </body>
 </html>
