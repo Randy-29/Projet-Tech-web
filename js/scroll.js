@@ -1,15 +1,26 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // 1. Navbar sticky and color change
+    // 1. Navbar transition on scroll
     const nav = document.querySelector('nav');
     window.addEventListener('scroll', () => {
-        if (window.scrollY > 100) {
+        if (window.scrollY > 50) {
             nav.classList.add('scrolled');
         } else {
             nav.classList.remove('scrolled');
         }
     });
 
-    // 2. Scroll Reveal (Intersection Observer)
+    // 2. Reading Progress Bar
+    const progressBar = document.getElementById('progress-bar');
+    if (progressBar) {
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            progressBar.style.width = scrolled + "%";
+        });
+    }
+
+    // 3. Scroll Reveal (Intersection Observer)
     const revealElements = document.querySelectorAll('.reveal');
     const revealOptions = {
         threshold: 0.15,
@@ -27,14 +38,5 @@ document.addEventListener('DOMContentLoaded', () => {
 
     revealElements.forEach(el => {
         revealOnScroll.observe(el);
-    });
-
-    // 3. Parallax Effect on Hero Image
-    window.addEventListener('scroll', () => {
-        const heroImg = document.querySelector('.hero img');
-        if (heroImg) {
-            const scrollValue = window.scrollY;
-            heroImg.style.transform = `translateY(${scrollValue * 0.15}px)`;
-        }
     });
 });

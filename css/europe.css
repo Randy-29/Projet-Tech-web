@@ -1,10 +1,9 @@
 :root {
-    --continent-primary: #1a3a6b;
+    --continent-accent: #1a3a6b;
     --continent-bg: #080e1a;
     --continent-text: #d0dff5;
 }
-body.europe-page {
-    background-color: var(--continent-bg);
-    color: var(--continent-text);
-}
-.europe-page .section-title { color: var(--continent-primary); }
+body { background-color: var(--continent-bg); color: var(--continent-text); }
+.card:hover, .continent-card:hover { box-shadow: 0 10px 40px rgba(26, 58, 107, 0.4); }
+.recipe-badge { background-color: var(--continent-accent); color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: bold; }
+.accordion-header { border-bottom: 1px solid rgba(26, 58, 107, 0.3); color: var(--continent-accent); cursor: pointer; padding: 15px 0; font-family: 'Cinzel', serif; display: flex; justify-content: space-between; align-items: center; }

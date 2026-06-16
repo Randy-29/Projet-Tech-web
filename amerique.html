@@ -3,67 +3,235 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amérique | Saveurs du Monde</title>
+    <title>Cuisine Américaine | Saveurs du Monde</title>
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/animations.css">
     <link rel="stylesheet" href="css/amerique.css">
 </head>
-<body class="amerique-page">
+<body>
     <div id="loader"></div>
     <div id="custom-cursor"></div>
+    <div id="progress-container"><div id="progress-bar"></div></div>
 
     <nav class="scrolled">
         <div class="brand">Saveurs du Monde</div>
-        <div class="burger">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
+        <div class="burger"><span></span><span></span><span></span></div>
         <ul class="nav-links">
             <li><a href="index.html">Accueil</a></li>
             <li><a href="afrique.html">Afrique</a></li>
             <li><a href="asie.html">Asie</a></li>
             <li><a href="europe.html">Europe</a></li>
             <li><a href="amerique.html" class="active">Amérique</a></li>
-            <li><a href="contact.html">Contact</a></li>
         </ul>
     </nav>
 
-    <header class="hero hero-animate" style="height: 60vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images/amerique/hero.svg'); background-size: cover;">
-        <h1 style="font-size: 5rem; margin-bottom: 10px;">L'Amérique</h1>
-        <p style="font-size: 1.5rem; letter-spacing: 2px; text-transform: uppercase;">Fusion et Audace Culinaire</p>
+    <header class="hero-banner hero-animate" style="height: 60vh; background: linear-gradient(rgba(8,18,8,0.7), rgba(8,18,8,0.7)), url('images/amerique/banner.svg') center/cover; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+        <p style="font-family: 'Cinzel', serif; letter-spacing: 3px; margin-bottom: 10px;">Accueil > Amérique</p>
+        <h1 style="font-size: 5rem; margin-bottom: 10px;">Cuisine Américaine</h1>
+        <p style="font-size: 1.5rem; font-style: italic;">Du ceviche à la pampa, une fusion de civilisations</p>
     </header>
 
-    <section>
-        <h2 class="section-title reveal">Spécialités Continentales</h2>
-        <div class="specialties-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px;">
-            <div class="card reveal" style="background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
-                <img src="images/amerique/tacos.svg" alt="Tacos" style="width: 100%; height: 250px; object-fit: cover;">
-                <div style="padding: 30px;">
-                    <h3 style="color: var(--continent-primary); margin-bottom: 15px;">Tacos al Pastor</h3>
-                    <p>La quintessence de la street food mexicaine raffinée.</p>
+    <section class="recipes-section">
+        <h2 class="section-title reveal">Fusion et Audace</h2>
+
+        <!-- Recipe 1: Ceviche -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/amerique/ceviche.svg" alt="Ceviche">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Pérou 🇵🇪</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Ceviche Classico</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐ | Temps : 20 min</p>
+                <p style="margin-bottom: 30px;">La fraîcheur brute de l'océan Pacifique. Du poisson blanc mariné dans le "leche de tigre" (citron vert, piment, coriandre).</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Ingrédients <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>500g filet de poisson blanc très frais (corvina ou mérou)</li>
+                            <li>Jus de 8 citrons verts pressés minute</li>
+                            <li>1 oignon rouge émincé en julienne fine</li>
+                            <li>1 c.s. coriandre fraîche ciselée</li>
+                            <li>1 piment limo haché (ou habanero)</li>
+                            <li>Sel, poivre, une pincée de gingembre râpé</li>
+                            <li>Accompagnement : maïs choclo et patate douce cuite</li>
+                        </ul>
+                    </div>
+                    <div class="accordion-header">Étapes <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <ol style="padding-left: 20px;">
+                            <li>Couper le poisson en cubes de 2cm, placer dans un bol froid.</li>
+                            <li>Saler le poisson et mélanger délicatement.</li>
+                            <li>Ajouter le piment, le gingembre et la coriandre.</li>
+                            <li>Verser le jus de citron vert sur le poisson (le poisson doit juste baigner).</li>
+                            <li>Laisser reposer 2-3 minutes (pas plus pour garder la tendreté).</li>
+                            <li>Ajouter l'oignon rouge, mélanger et servir immédiatement avec la patate douce.</li>
+                        </ol>
+                    </div>
                 </div>
             </div>
-            <div class="card reveal delay-1" style="background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
-                <img src="images/amerique/burger.svg" alt="Burger" style="width: 100%; height: 250px; object-fit: cover;">
-                <div style="padding: 30px;">
-                    <h3 style="color: var(--continent-primary); margin-bottom: 15px;">Burger Artisanal</h3>
-                    <p>L'icône américaine réinventée avec des produits d'exception.</p>
+        </div>
+
+        <!-- Recipe 2: Tacos al Pastor -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/amerique/tacos.svg" alt="Tacos">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Mexique 🇲🇽</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Tacos al Pastor</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐ | Temps : 45 min + marinade</p>
+                <p style="margin-bottom: 30px;">La quintessence de la street food mexicaine. Porc mariné aux épices achiote et à l'ananas, servi sur de petites tortillas de maïs.</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Ingrédients <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>1kg d'échine de porc coupée en tranches fines</li>
+                            <li>3 c.s. pâte d'achiote</li>
+                            <li>2 piments guajillo réhydratés</li>
+                            <li>1/2 tasse de vinaigre de pomme</li>
+                            <li>1/2 ananas frais</li>
+                            <li>Petites tortillas de maïs</li>
+                            <li>Oignon blanc et coriandre hachés</li>
+                        </ul>
+                    </div>
+                    <div class="accordion-header">Étapes <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <ol style="padding-left: 20px;">
+                            <li>Mixer achiote, piments, vinaigre et épices pour la marinade.</li>
+                            <li>Mariner la viande au moins 4 heures.</li>
+                            <li>Saisir la viande à feu vif (ou à la broche verticale si possible).</li>
+                            <li>Couper la viande en petits morceaux.</li>
+                            <li>Servir sur des tortillas chaudes avec des dés d'ananas, oignon et coriandre.</li>
+                        </ol>
+                    </div>
                 </div>
             </div>
-            <div class="card reveal delay-2" style="background: rgba(255,255,255,0.05); border-radius: 10px; overflow: hidden;">
-                <img src="images/amerique/ceviche.svg" alt="Ceviche" style="width: 100%; height: 250px; object-fit: cover;">
-                <div style="padding: 30px;">
-                    <h3 style="color: var(--continent-primary); margin-bottom: 15px;">Ceviche Péruvien</h3>
-                    <p>La fraîcheur brute de l'océan sublimée par le piment et le citron.</p>
+        </div>
+
+        <!-- Recipe 3: Brisket -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/amerique/brisket.svg" alt="Brisket">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">États-Unis 🇺🇸</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Brisket BBQ Texan</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐ | Temps : 14h</p>
+                <p style="margin-bottom: 30px;">Le sommet de l'art du fumage. Une poitrine de bœuf cuite à basse température pendant des heures jusqu'à devenir fondante et développer son "bark" noir caractéristique.</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Détails <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <p>Poitrine de bœuf entière (6-8kg), poivre noir concassé, sel de mer (rub 50/50). Fumé au bois de chêne à 110°C jusqu'à une température interne de 95°C. Un repos de 2 heures en glacière est crucial.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe 4: Feijoada -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/amerique/feijoada.svg" alt="Feijoada">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Brésil 🇧🇷</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Feijoada</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐ | Temps : 3h</p>
+                <p style="margin-bottom: 30px;">Le plat national brésilien. Un ragoût riche de haricots noirs et de diverses variétés de porc et de bœuf, servi traditionnellement le samedi.</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Ingrédients <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <p>Haricots noirs, saucisse calabresa, paio, travers de porc, viande séchée (carne seca), oignon, ail, feuilles de laurier, orange. Servi avec riz, farofa et couve (chou cavalier).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe 5: Poutine -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/amerique/poutine.svg" alt="Poutine">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Canada 🇨🇦</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Poutine Québécoise</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐ | Temps : 30 min</p>
+                <p style="margin-bottom: 30px;">Le réconfort ultime du Québec. Frites maison croustillantes, fromage en grain "couic-couic" et une sauce brune onctueuse et chaude.</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Détails <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <p>Pommes de terre Russet, fromage en grain frais, sauce brune (bouillon bœuf et poulet, roux, vinaigre balsamique, poivre). La sauce doit être assez chaude pour ramollir le fromage sans le faire fondre totalement.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe 6: Arepa -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/amerique/arepa.svg" alt="Arepa">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Colombie 🇨🇴</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Arepa de Choclo</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐ | Temps : 20 min</p>
+                <p style="margin-bottom: 30px;">Petite galette de maïs doux traditionnelle, grillée et fourrée de fromage fondant (queso de mano). Un délice sucré-salé.</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Ingrédients <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <p>Maïs doux frais, farine de maïs précuite, lait, beurre, sucre, sel, fromage type mozzarella ou quesito. Cuisson sur "budare" ou poêle chaude.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe 7: Empanadas -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/amerique/empanadas.svg" alt="Empanadas">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Argentine 🇦🇷</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Empanadas Mendoza</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐ | Temps : 1h30</p>
+                <p style="margin-bottom: 30px;">Petits chaussons fourrés à la viande, oignons, olives et œufs durs. Chaque province argentine a son propre "repulgue" (pliage).</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Étapes <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <ol style="padding-left: 20px;">
+                            <li>Préparer la garniture (pino) : viande hachée, beaucoup d'oignons, cumin, paprika.</li>
+                            <li>Laisser refroidir la farce (essentiel).</li>
+                            <li>Ajouter olives et quartiers d'œufs durs.</li>
+                            <li>Remplir les disques de pâte, fermer avec le repulgue.</li>
+                            <li>Cuire au four très chaud 12-15 min.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe 8: Asado -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/amerique/asado.svg" alt="Asado">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Argentine 🇦🇷</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Asado Criollo</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐ | Temps : 3h</p>
+                <p style="margin-bottom: 30px;">Plus qu'un barbecue, un rituel social. Des pièces de bœuf d'exception grillées lentement à la braise de bois (leña), servies avec du chimichurri.</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Détails <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <p>Costillar (plat de côtes), vacío, chorizos, morcillas. Sel de mer uniquement. Chimichurri : persil, ail, origan, piment, vinaigre, huile.</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <footer>
-        <div class="footer-logo">Saveurs du Monde</div>
-        <p>&copy; 2024 - Voyage Culinaire Haut de Gamme</p>
+        <div class="footer-bottom">&copy; 2025 Saveurs du Monde.</div>
     </footer>
 
     <script src="js/main.js"></script>
