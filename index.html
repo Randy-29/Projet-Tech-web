@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saveurs du Monde | Accueil</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <style>
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 10%;
+            background: radial-gradient(circle at 50% 50%, #1a1a1a 0%, #0e0e0e 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        #particles-canvas {
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            pointer-events: none;
+        }
+        .hero-left {
+            flex: 1;
+            z-index: 2;
+        }
+        .hero-right {
+            flex: 1;
+            display: flex;
+            justify-content: flex-end;
+            z-index: 2;
+        }
+        .btn-gold {
+            display: inline-block;
+            padding: 15px 35px;
+            background: var(--accent-gold);
+            color: #000;
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+            border-radius: 4px;
+            margin-top: 30px;
+            transition: 0.4s;
+            border: 2px solid var(--accent-gold);
+        }
+        .btn-gold:hover {
+            background: transparent;
+            color: var(--accent-gold);
+        }
+        .continents-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+        .continent-card {
+            background: #151515;
+            border-radius: 12px;
+            overflow: hidden;
+            padding: 40px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-top: 8px solid var(--c-accent);
+        }
+        .continent-card h3 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            margin: 15px 0;
+            color: var(--c-accent);
+        }
+        .continent-card p {
+            font-size: 0.95rem;
+            margin-bottom: 25px;
+            opacity: 0.8;
+        }
+        .btn-discover {
+            padding: 10px 25px;
+            border: 1px solid var(--c-accent);
+            color: var(--c-accent);
+            font-family: 'Cinzel', serif;
+            transition: 0.4s;
+        }
+        .continent-card:hover .btn-discover {
+            background: var(--c-accent);
+            color: #fff;
+        }
+
+        /* Carousel */
+        .featured-section {
+            background: #050505;
+            padding: 100px 0;
+        }
+        .carousel-container {
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+            height: 500px;
+        }
+        .carousel-slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            padding: 0 5%;
+        }
+        .slide-img {
+            flex: 1;
+            height: 100%;
+            border-radius: 16px;
+            overflow: hidden;
+        }
+        .slide-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .slide-content {
+            flex: 1;
+            padding-left: 50px;
+        }
+        .slide-content h3 {
+            font-size: 3rem;
+            color: var(--accent-gold);
+            margin-bottom: 10px;
+        }
+        .slide-content .country {
+            font-family: 'Cinzel', serif;
+            color: var(--accent-gold);
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .hero { flex-direction: column; padding-top: 100px; text-align: center; }
+            .hero-right { justify-content: center; margin-top: 50px; }
+            .continents-grid { grid-template-columns: 1fr; }
+            .carousel-slide { flex-direction: column; height: auto; }
+            .carousel-container { height: auto; min-height: 600px; }
+            .slide-content { padding-left: 0; margin-top: 30px; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <div id="loader"></div>
+    <div id="custom-cursor"></div>
+
+    <nav>
+        <div class="brand">Saveurs du Monde</div>
+        <div class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Accueil</a></li>
+            <li><a href="afrique.html">Afrique</a></li>
+            <li><a href="asie.html">Asie</a></li>
+            <li><a href="europe.html">Europe</a></li>
+            <li><a href="amerique.html">Amérique</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <canvas id="particles-canvas"></canvas>
+        <div class="hero-left hero-animate">
+            <h1 style="font-size: 72px; color: var(--accent-gold); line-height: 1.1;">Saveurs du Monde</h1>
+            <p style="font-size: 1.5rem; font-style: italic; margin: 10px 0 20px;">Un voyage culinaire à travers les continents</p>
+            <p style="max-width: 500px; opacity: 0.9;">Découvrez les recettes authentiques, les ingrédients secrets et les traditions culinaires de l'Afrique, l'Asie, l'Europe et l'Amérique.</p>
+            <a href="#selection" class="btn-gold">Explorer les saveurs →</a>
+        </div>
+        <div class="hero-right hero-animate hero-img-container">
+            <img src="images/hero.svg" alt="Gastronomie" class="hero-img-3d" style="max-width: 80%; border-radius: 12px; box-shadow: 0 30px 60px rgba(0,0,0,0.6);">
+        </div>
+    </header>
+
+    <section id="selection">
+        <h2 class="section-title reveal">Les Continents</h2>
+        <div class="continents-grid">
+            <!-- Afrique -->
+            <div class="continent-card reveal reveal-delay-1" style="--c-accent: #C1440E;">
+                <span>🌍</span>
+                <h3>Afrique</h3>
+                <p>La cuisine africaine est un kaléidoscope de saveurs et d'épices millénaires. Des tajines parfumés du Maghreb aux ragoûts fumés d'Afrique de l'Ouest, chaque plat raconte l'histoire d'un peuple ancré dans sa terre.</p>
+                <a href="afrique.html" class="btn-discover">Découvrir →</a>
+            </div>
+            <!-- Asie -->
+            <div class="continent-card reveal reveal-delay-2" style="--c-accent: #B5002A;">
+                <span>🌏</span>
+                <h3>Asie</h3>
+                <p>L'Asie abrite la plus grande diversité culinaire de la planète. Des sushis délicats du Japon aux currys explosifs de l'Inde, la cuisine asiatique repose sur un équilibre subtil entre cinq saveurs.</p>
+                <a href="asie.html" class="btn-discover">Découvrir →</a>
+            </div>
+            <!-- Europe -->
+            <div class="continent-card reveal reveal-delay-1" style="--c-accent: #1a3a6b;">
+                <span>🌍</span>
+                <h3>Europe</h3>
+                <p>La cuisine européenne est synonyme de raffinement et de terroir. De la pasta artisanale italienne aux fromages affinés français, l'Europe a façonné les fondements de la gastronomie mondiale.</p>
+                <a href="europe.html" class="btn-discover">Découvrir →</a>
+            </div>
+            <!-- Amérique -->
+            <div class="continent-card reveal reveal-delay-2" style="--c-accent: #2d6a2d;">
+                <span>🌎</span>
+                <h3>Amérique</h3>
+                <p>Du ceviche péruvien aux barbecues texans, les Amériques offrent une fusion extraordinaire entre cuisines autochtones et influences mondiales. Une identité culinaire unique et plurielle.</p>
+                <a href="amerique.html" class="btn-discover">Découvrir →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="featured-section">
+        <h2 class="section-title reveal">Plats Vedettes</h2>
+        <div class="carousel-container">
+            <div class="carousel-slide active" id="slide-1">
+                <div class="slide-img">
+                    <img src="images/afrique/couscous.svg" alt="Tajine">
+                </div>
+                <div class="slide-content">
+                    <span class="country">Maroc</span>
+                    <h3>Tajine de Poulet</h3>
+                    <p>Un symbole de la gastronomie marocaine, mariant la tendresse du poulet aux notes acidulées des citrons confits.</p>
+                </div>
+            </div>
+            <div class="carousel-slide" id="slide-2">
+                <div class="slide-img">
+                    <img src="images/asie/sushi.svg" alt="Sushi">
+                </div>
+                <div class="slide-content">
+                    <span class="country">Japon</span>
+                    <h3>Sushi Omakase</h3>
+                    <p>La pureté du poisson cru mariée à la perfection du riz vinaigré, un art millénaire.</p>
+                </div>
+            </div>
+            <div class="carousel-slide" id="slide-3">
+                <div class="slide-img">
+                    <img src="images/europe/paella.svg" alt="Paella">
+                </div>
+                <div class="slide-content">
+                    <span class="country">Espagne</span>
+                    <h3>Paella Valenciana</h3>
+                    <p>Le soleil de l'Espagne dans une poêle : riz safrané, produits de la mer et viandes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-top">
+            <div class="footer-info">
+                <div class="footer-logo">Saveurs du Monde</div>
+                <p>Un voyage culinaire sans frontières à la découverte des traditions les plus raffinées du globe.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Continents</h4>
+                <ul>
+                    <li><a href="afrique.html">Afrique</a></li>
+                    <li><a href="asie.html">Asie</a></li>
+                    <li><a href="europe.html">Europe</a></li>
+                    <li><a href="amerique.html">Amérique</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="#">À Propos</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Saveurs du Monde. Tous droits réservés.
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/scroll.js"></script>
+    <script>
+        // Automatic Carousel
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        setInterval(() => {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }, 5000);
+    </script>
+</body>
+</html>

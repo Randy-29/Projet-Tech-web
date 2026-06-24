@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuisine Asiatique | Saveurs du Monde</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/asie.css">
+</head>
+<body>
+    <div id="loader"></div>
+    <div id="custom-cursor"></div>
+    <div id="progress-container"><div id="progress-bar"></div></div>
+
+    <nav class="scrolled">
+        <div class="brand">Saveurs du Monde</div>
+        <div class="burger"><span></span><span></span><span></span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="afrique.html">Afrique</a></li>
+            <li><a href="asie.html" class="active">Asie</a></li>
+            <li><a href="europe.html">Europe</a></li>
+            <li><a href="amerique.html">Amérique</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero-banner hero-animate" style="height: 60vh; background: linear-gradient(rgba(21,0,8,0.7), rgba(21,0,8,0.7)), url('images/asie/banner.svg') center/cover; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+        <p style="font-family: 'Cinzel', serif; letter-spacing: 3px; margin-bottom: 10px;">Accueil > Asie</p>
+        <h1 style="font-size: 5rem; margin-bottom: 10px;">Cuisine Asiatique</h1>
+        <p style="font-size: 1.5rem; font-style: italic;">Cinq saveurs, mille traditions</p>
+    </header>
+
+    <section class="recipes-section">
+        <h2 class="section-title reveal">Équilibre et Finesse</h2>
+
+        <!-- Recipe 1 -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/asie/sushi.svg" alt="Sushi">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Japon 🇯🇵</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Sushi & Maki</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐ | Temps : 1h</p>
+                <p style="margin-bottom: 30px;">Art millénaire japonais, le sushi transcende la simple nourriture pour devenir une philosophie : fraîcheur absolue et équilibre parfait.</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Ingrédients <span class="icon">▼</span></div>
+                    <div class="accordion-content"><ul><li>300g riz à sushi</li><li>Vinaigre de riz</li><li>Saumon/Thon frais</li><li>Feuilles nori</li></ul></div>
+                    <div class="accordion-header">Étapes <span class="icon">▼</span></div>
+                    <div class="accordion-content"><ol><li>Laver et cuire le riz.</li><li>Assaisonner au vinaigre.</li><li>Rouler les maki avec la natte.</li></ol></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe 2 (Alternated) -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/asie/padthai.svg" alt="Pad Thai">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Thaïlande 🇹🇭</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Pad Thaï</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐ | Temps : 30 min</p>
+                <p style="margin-bottom: 30px;">Le plat symbole de la Thaïlande. Ses nouilles de riz sautées à la sauce tamarin offrent un équilibre parfait sucré-salé-acidulé.</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Détails <span class="icon">▼</span></div>
+                    <div class="accordion-content"><p>Nouilles de riz, crevettes, œufs, tamarin, sauce poisson, cacahuètes, citron vert.</p></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Adding more recipes 3-8 following same structure... -->
+        <!-- Recipe 3 -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/asie/biryani.svg" alt="Biryani">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Inde 🇮🇳</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Biryani au Poulet</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐⭐ | Temps : 2h</p>
+                <p style="margin-bottom: 30px;">Le roi des plats festifs indiens, une superposition savante de riz au safran et de viande marinée cuite à l'étouffée.</p>
+            </div>
+        </div>
+        <!-- Recipe 4 (Alternated) -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/asie/dimsum.svg" alt="Dim Sum">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Chine 🇨🇳</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Dim Sum</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐ | Temps : 1h30</p>
+                <p style="margin-bottom: 30px;">L'art du "toucher le cœur". De petites bouchées délicates servies dans des paniers en bambou vapeur.</p>
+            </div>
+        </div>
+        <!-- 5. Pho Bo -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/asie/pho.svg" alt="Pho Bo">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Vietnam 🇻🇳</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Pho Bo</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐ | Temps : 8h</p>
+                <p style="margin-bottom: 30px;">L'âme du Vietnam dans un bol. Un bouillon de bœuf aux épices, mijoté des heures durant.</p>
+            </div>
+        </div>
+        <!-- 6. Rendang -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/asie/rendang.svg" alt="Rendang">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Indonésie 🇮🇩</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Rendang</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐⭐ | Temps : 4h</p>
+                <p style="margin-bottom: 30px;">Un curry sec indonésien où le bœuf mijote dans le lait de coco jusqu'à absorption totale.</p>
+            </div>
+        </div>
+        <!-- 7. Bibimbap -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/asie/bibimbap.svg" alt="Bibimbap">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Corée du Sud 🇰🇷</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Bibimbap</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐ | Temps : 45 min</p>
+                <p style="margin-bottom: 30px;">"Mélanger et manger" — un arc-en-ciel nutritif de riz, légumes, viande et œuf.</p>
+            </div>
+        </div>
+        <!-- 8. Mansaf -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/asie/mansaf.svg" alt="Mansaf">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Jordanie 🇯🇴</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Mansaf</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐ | Temps : 2h</p>
+                <p style="margin-bottom: 30px;">L'agneau braisé dans le yaourt fermenté de brebis séché, servi sur un plateau de riz au safran.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2025 Saveurs du Monde.</div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/scroll.js"></script>
+</body>
+</html>

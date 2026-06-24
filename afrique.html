@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuisine Africaine | Saveurs du Monde</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/afrique.css">
+</head>
+<body>
+    <div id="loader"></div>
+    <div id="custom-cursor"></div>
+    <div id="progress-container"><div id="progress-bar"></div></div>
+
+    <nav class="scrolled">
+        <div class="brand">Saveurs du Monde</div>
+        <div class="burger"><span></span><span></span><span></span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="afrique.html" class="active">Afrique</a></li>
+            <li><a href="asie.html">Asie</a></li>
+            <li><a href="europe.html">Europe</a></li>
+            <li><a href="amerique.html">Amérique</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero-banner hero-animate" style="height: 60vh; background: linear-gradient(rgba(26,12,7,0.7), rgba(26,12,7,0.7)), url('images/afrique/banner.svg') center/cover; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+        <p style="font-family: 'Cinzel', serif; letter-spacing: 3px; margin-bottom: 10px;">Accueil > Afrique</p>
+        <h1 style="font-size: 5rem; margin-bottom: 10px;">Cuisine Africaine</h1>
+        <p style="font-size: 1.5rem; font-style: italic;">Des saveurs millénaires, une générosité sans frontières</p>
+    </header>
+
+    <section class="recipes-section">
+        <h2 class="section-title reveal">Héritage Culinaire</h2>
+
+        <!-- Recette 1 -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/afrique/tajine.svg" alt="Tajine">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Maroc 🇲🇦</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Tajine de Poulet</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐ | Temps : 1h30</p>
+                <p style="margin-bottom: 30px;">Un symbole de la gastronomie marocaine, ce tajine parfumé marie la tendresse du poulet aux notes acidulées des citrons confits et au fruité des olives vertes.</p>
+
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Ingrédients <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>1 poulet entier coupé en morceaux</li>
+                            <li>2 citrons confits coupés en quartiers</li>
+                            <li>200g d'olives vertes dénoyautées</li>
+                            <li>2 oignons émincés</li>
+                            <li>3 gousses d'ail écrasées</li>
+                        </ul>
+                    </div>
+                    <div class="accordion-header">Étapes <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <ol style="padding-left: 20px;">
+                            <li>Faire chauffer l'huile dans le tajine à feu moyen.</li>
+                            <li>Faire dorer les morceaux de poulet sur toutes les faces.</li>
+                            <li>Faire revenir les oignons et l'ail.</li>
+                            <li>Ajouter les épices, les citrons et les olives.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recette 2 (Alternée) -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/afrique/jollof.svg" alt="Jollof">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Nigeria 🇳🇬</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Jollof Rice</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐ | Temps : 1h</p>
+                <p style="margin-bottom: 30px;">Le plat le plus disputé d'Afrique de l'Ouest. Ce riz rouge au parfum de tomate fumée et d'épices est le roi des fêtes et célébrations.</p>
+
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Ingrédients <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>500g riz long grain lavé</li>
+                            <li>400g tomates concassées</li>
+                            <li>2 poivrons rouges</li>
+                            <li>500ml bouillon de poulet</li>
+                        </ul>
+                    </div>
+                    <div class="accordion-header">Étapes <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <ol style="padding-left: 20px;">
+                            <li>Mixer tomates, poivrons et oignon.</li>
+                            <li>Faire revenir la purée 20 min.</li>
+                            <li>Ajouter bouillon et épices.</li>
+                            <li>Cuire le riz à couvert 25 min.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recette 3 -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/afrique/injera.svg" alt="Injera">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Éthiopie 🇪🇹</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Injera & Doro Wat</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐⭐ | Temps : 3h</p>
+                <p style="margin-bottom: 30px;">L'injera, cette crêpe spongieuse au goût légèrement acidulé, sert d'assiette pour le doro wat, un ragoût de poulet au berbéré brûlant de saveurs.</p>
+
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Ingrédients <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>500g farine de teff</li>
+                            <li>1 poulet coupé</li>
+                            <li>3 c.s. berbéré</li>
+                            <li>6 œufs durs</li>
+                        </ul>
+                    </div>
+                    <div class="accordion-header">Étapes <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <ol style="padding-left: 20px;">
+                            <li>Fermenter la pâte à injera 2 jours.</li>
+                            <li>Caraméliser les oignons à sec pendant 1h.</li>
+                            <li>Mijoter le poulet avec le berbéré.</li>
+                            <li>Servir sur l'injera.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recette 4 (Alternée) -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/afrique/thieboudienne.svg" alt="Thieboudienne">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Sénégal 🇸🇳</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Thiéboudienne</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐ | Temps : 2h</p>
+                <p style="margin-bottom: 30px;">Le plat national sénégalais. Ce riz au poisson coloré à la tomate, cuit dans un bouillon parfumé avec des légumes variés, est l'âme de la cuisine sénégalaise.</p>
+
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Ingrédients <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <ul>
+                            <li>500g riz brisé</li>
+                            <li>1kg poisson entier</li>
+                            <li>Carottes, chou, aubergine</li>
+                            <li>Concentré de tomate</li>
+                        </ul>
+                    </div>
+                    <div class="accordion-header">Étapes <span class="icon">▼</span></div>
+                    <div class="accordion-content">
+                        <ol style="padding-left: 20px;">
+                            <li>Farcir et frire le poisson.</li>
+                            <li>Préparer le bouillon rouge à la tomate.</li>
+                            <li>Cuire les légumes puis le riz dans le bouillon.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Remaining recipes 5-8 simplified for length but keeping structure -->
+        <!-- 5. Bobotie -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/afrique/bobotie.svg" alt="Bobotie">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Afrique du Sud 🇿🇦</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Bobotie</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐ | Temps : 1h15</p>
+                <p style="margin-bottom: 30px;">Un gratin de viande épicée surmontée d'une délicate custard dorée aux œufs. Doux, fruité et épicé.</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Détails <span class="icon">▼</span></div>
+                    <div class="accordion-content"><p>Viande hachée, pain de mie, lait, curry, curcuma, abricots secs, amandes, œufs.</p></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. Mafe -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/afrique/mafe.svg" alt="Mafe">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Mali 🇲🇱</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Mafé</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐ | Temps : 1h30</p>
+                <p style="margin-bottom: 30px;">Le ragoût à la pâte d'arachide est l'âme de la cuisine d'Afrique de l'Ouest. Onctueux, riche et profondément parfumé.</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Détails <span class="icon">▼</span></div>
+                    <div class="accordion-content"><p>Bœuf, pâte d'arachide, tomates, carottes, navets, patates douces.</p></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7. Fufu -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/afrique/fufu.svg" alt="Fufu">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Ghana 🇬🇭</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Fufu & Egusi Soup</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐ | Temps : 1h30</p>
+                <p style="margin-bottom: 30px;">Une boule de féculent moelleuse plongée dans une soupe de graines de courge torréfiées.</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Détails <span class="icon">▼</span></div>
+                    <div class="accordion-content"><p>Igname, manioc, graines d'egusi, viande de chèvre, crevettes séchées, huile de palme.</p></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 8. Nyama -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/afrique/nyama.svg" alt="Nyama Choma">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Kenya 🇰🇪</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Nyama Choma</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐ | Temps : 45 min</p>
+                <p style="margin-bottom: 30px;">"Viande grillée" en swahili. Des brochettes grillées sur charbon de bois, le plat social par excellence.</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Détails <span class="icon">▼</span></div>
+                    <div class="accordion-content"><p>Viande de chèvre ou bœuf, citron, ail, gingembre, cumin, paprika, kachumbari.</p></div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="footer-top">
+            <div class="footer-info">
+                <div class="footer-logo">Saveurs du Monde</div>
+                <p>Un voyage culinaire sans frontières.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Continents</h4>
+                <ul>
+                    <li><a href="afrique.html">Afrique</a></li>
+                    <li><a href="asie.html">Asie</a></li>
+                    <li><a href="europe.html">Europe</a></li>
+                    <li><a href="amerique.html">Amérique</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">&copy; 2025 Saveurs du Monde.</div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/scroll.js"></script>
+</body>
+</html>

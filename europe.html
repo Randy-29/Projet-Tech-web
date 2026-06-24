@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuisine Européenne | Saveurs du Monde</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/europe.css">
+</head>
+<body>
+    <div id="loader"></div>
+    <div id="custom-cursor"></div>
+    <div id="progress-container"><div id="progress-bar"></div></div>
+
+    <nav class="scrolled">
+        <div class="brand">Saveurs du Monde</div>
+        <div class="burger"><span></span><span></span><span></span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="afrique.html">Afrique</a></li>
+            <li><a href="asie.html">Asie</a></li>
+            <li><a href="europe.html" class="active">Europe</a></li>
+            <li><a href="amerique.html">Amérique</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero-banner hero-animate" style="height: 60vh; background: linear-gradient(rgba(8,14,26,0.7), rgba(8,14,26,0.7)), url('images/europe/banner.svg') center/cover; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
+        <p style="font-family: 'Cinzel', serif; letter-spacing: 3px; margin-bottom: 10px;">Accueil > Europe</p>
+        <h1 style="font-size: 5rem; margin-bottom: 10px;">Cuisine Européenne</h1>
+        <p style="font-size: 1.5rem; font-style: italic;">L'art du terroir et du raffinement</p>
+    </header>
+
+    <section class="recipes-section">
+        <h2 class="section-title reveal">Tradition et Élégance</h2>
+
+        <!-- Recipe 1 -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/europe/carbonara.svg" alt="Carbonara">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Italie 🇮🇹</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Pasta Carbonara</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐ | Temps : 30 min</p>
+                <p style="margin-bottom: 30px;">La vraie recette romaine : guanciale, œufs, pecorino et poivre. Pas de crème, juste la perfection crémeuse du geste.</p>
+                <div class="recipe-accordion">
+                    <div class="accordion-header">Détails <span class="icon">▼</span></div>
+                    <div class="accordion-content"><p>Pâtes, guanciale, jaunes d'œufs, pecorino romano, parmesan, poivre noir.</p></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recipe 2 -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/europe/bouillabaisse.svg" alt="Bouillabaisse">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">France 🇫🇷</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Bouillabaisse</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐⭐ | Temps : 2h</p>
+                <p style="margin-bottom: 30px;">Une symphonie marine de Marseille. Des poissons de roche cuits dans un bouillon parfumé au safran et au fenouil.</p>
+            </div>
+        </div>
+
+        <!-- 3. Paella -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/europe/paella.svg" alt="Paella">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Espagne 🇪🇸</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Paella Valenciana</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐⭐ | Temps : 1h</p>
+                <p style="margin-bottom: 30px;">L'icône de Valence. Riz Bomba, viandes, légumes et le précieux safran cuits dans la paella traditionnelle.</p>
+            </div>
+        </div>
+
+        <!-- 4. Schnitzel -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/europe/schnitzel.svg" alt="Schnitzel">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Autriche 🇦🇹</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Wiener Schnitzel</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐ | Temps : 30 min</p>
+                <p style="margin-bottom: 30px;">Une escalope de veau ultra-fine, panée et dorée au beurre clarifié. La fierté de Vienne.</p>
+            </div>
+        </div>
+
+        <!-- 5. Pierogi -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/europe/pierogi.svg" alt="Pierogi">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Pologne 🇵🇱</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Pierogi</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐ | Temps : 1h30</p>
+                <p style="margin-bottom: 30px;">De délicieux raviolis polonais farcis à la pomme de terre et au fromage, servis avec des oignons caramélisés.</p>
+            </div>
+        </div>
+
+        <!-- 6. Fish & Chips -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/europe/fishchips.svg" alt="Fish & Chips">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Royaume-Uni 🇬🇧</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Fish & Chips</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐ | Temps : 45 min</p>
+                <p style="margin-bottom: 30px;">Du poisson frais dans une pâte à la bière croustillante, accompagné de frites maison et de vinaigre de malt.</p>
+            </div>
+        </div>
+
+        <!-- 7. Moules-Frites -->
+        <div class="recipe-row reveal" style="display: flex; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/europe/moules.svg" alt="Moules">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Belgique 🇧🇪</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Moules-Frites</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐ | Temps : 30 min</p>
+                <p style="margin-bottom: 30px;">Moules de bouchot cuites au vin blanc et céleri, servies avec les célèbres frites belges à double cuisson.</p>
+            </div>
+        </div>
+
+        <!-- 8. Goulash -->
+        <div class="recipe-row reveal" style="display: flex; flex-direction: row-reverse; gap: 50px; margin-bottom: 100px; align-items: center;">
+            <div class="recipe-img-box" style="flex: 1; height: 400px;">
+                <img src="images/europe/goulash.svg" alt="Goulash">
+            </div>
+            <div class="recipe-content" style="flex: 1;">
+                <span class="recipe-badge">Hongrie 🇭🇺</span>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Goulash</h2>
+                <p style="margin-bottom: 20px;">Difficulté : ⭐⭐ | Temps : 2h</p>
+                <p style="margin-bottom: 30px;">Un ragoût de bœuf richement parfumé au paprika de Hongrie, mijoté avec oignons et poivrons.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">&copy; 2025 Saveurs du Monde.</div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/scroll.js"></script>
+</body>
+</html>
